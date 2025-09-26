@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main()
+{
+	int n,sum=0;
+	printf("enter the size of array");
+	scanf("%d",&n);
+	int arr[n];
+	int *ptr;
+	ptr = &arr[n];
+	for(int i=0;i<=n;i++){
+		scanf("%d",(ptr+i));
+	}
+	for(int i=0;i<n;i++){
+		sum+=*(ptr+i);
+	}
+	printf("%d is sum %d",sum,n);
+	return 0;
+}
